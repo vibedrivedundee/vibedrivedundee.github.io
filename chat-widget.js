@@ -7,7 +7,7 @@
 
   // ---- Settings -------------------------------------------------------
   var ENDPOINT = window.VIBE_CHAT_ENDPOINT ||
-    'https://hook.eu1.make.com/kqh8cad8oththpihnxy9s5th3pgsjxlkb';
+    'https://hook.eu1.make.com/kqh8cad8othtpihnxy9s5th3pgsjxlkb';
   var CONTACT_EMAIL = 'vibedrive.motorschool@gmail.com';
   var CONTACT_URL = 'contact.html';
   var TIMEOUT_MS = 40000;
